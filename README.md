@@ -37,9 +37,3 @@ python Main.py
 | `Window_logic.py` | space bar input handler and audio player |
 | `translator.py` | the Morse dictionary and the translation functions |
 
-## Known limitations
-
-- Space bar input works in Text → Morse mode only. It cannot produce a space between words.
-- In Morse → Text mode, typing a character that is not a dot, a dash, a space or `/` shows a warning pop-up.
-- Audio playback blocks the window while it plays.
-- On start the console prints Qt warnings about the unsupported `transform` style property; they are harmless.
